@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-03-24T12:37:05.882665",
+  "prototypes": [
+    {
+      "idea": "Tool/API that simplifies hard to automate smart contract testing",
+      "mvp_name": "Hermes Orchestrator",
+      "build_time_estimate": "1-2 weeks",
+      "infrastructure_status": {
+        "Hermes running": true,
+        "Mission-control accessible": true,
+        "Workspace GUI": true
+      },
+      "build_plan": [
+        "Create agent registration endpoint",
+        "Build task queue system",
+        "Add Stripe/PayPal integration"
+      ],
+      "revenue_test": "Charge $99/month for up to 10 concurrent agents",
+      "target_customers": "AI startups, crypto projects, agencies",
+      "launch_plan": {
+        "week_1": [
+          "Day 1-2: Set up mission-control with agent registration",
+          "Day 3-4: Create basic task queue system",
+          "Day 5-7: Add usage tracking and billing hooks"
+        ],
+        "week_2": [
+          "Day 8-10: Build customer dashboard",
+          "Day 11-12: Add Stripe integration",
+          "Day 13-14: Create onboarding documentation"
+        ],
+        "week_3": [
+          "Day 15-17: Test with 3 internal agents",
+          "Day 18-20: Fix bugs, improve reliability",
+          "Day 21-22: Prepare marketing materials"
+        ],
+        "week_4": [
+          "Day 23-25: Launch to first 5 beta customers",
+          "Day 26-28: Collect feedback, iterate",
+          "Day 29-30: Plan scale-up based on results"
+        ],
+        "success_metrics": [
+          "3 paying customers by day 30",
+          "$500 MRR target",
+          "90% task completion rate",
+          "< 24h customer support response"
+        ]
+      },
+      "smoke_test_passed": true
+    },
+    {
+      "idea": "Tokenized approach to difficult to tokenize real-world assets",
+      "mvp_name": "Hermes Skills Marketplace",
+      "build_time_estimate": "2-3 weeks",
+      "existing_assets": {
+        "exists": true,
+        "skill_count": 26,
+        "skills": [
+          "domain",
+          "mlops",
+          "data-science",
+          "feeds",
+          "smart-home"
+        ]
+      },
+      "build_plan": [
+        "Extend ~/.hermes/skills/ with pricing metadata",
+        "Create skill execution API with usage metering",
+        "Integrate Stripe for fiat, WalletConnect for crypto",
+        "Build web interface at skills.hermes-agent.com",
+        "Add revenue sharing smart contract (optional)"
+      ],
+      "revenue_model": "30% platform fee on skill usage",
+      "monetization_test": "List 10 premium skills at $5-50/month",
+      "target_users": "Hermes users, AI developers, enterprises",
+      "launch_plan": {
+        "week_1": [
+          "Day 1-2: Extend skills format with pricing metadata",
+          "Day 3-4: Build skill execution API",
+          "Day 5-7: Add usage metering and tracking"
+        ],
+        "week_2": [
+          "Day 8-10: Create developer portal",
+          "Day 11-12: Add payment processing",
+          "Day 13-14: Build skill discovery interface"
+        ],
+        "week_3": [
+          "Day 15-17: Migrate 10 existing skills to paid model",
+          "Day 18-20: Test with 5 developer users",
+          "Day 21-22: Create skill submission guidelines"
+        ],
+        "week_4": [
+          "Day 23-25: Launch marketplace beta",
+          "Day 26-28: Onboard first skill creators",
+          "Day 29-30: Process first transactions"
+        ],
+        "success_metrics": [
+          "10 premium skills listed",
+          "5 skill creators onboarded",
+          "$300 in platform revenue",
+          "100 skill executions/week"
+        ]
+      },
+      "smoke_test_passed": true
+    }
+  ]
+}
